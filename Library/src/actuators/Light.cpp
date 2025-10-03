@@ -201,4 +201,15 @@ std::vector<Renderable> Light::Render()
     return items;
 }
 
+void Light::Switch(bool on)
+{
+    if(glLight != nullptr)
+    {
+        if(on)
+            glLight->SwitchOn();
+        else
+            glLight->SwitchOff();
+    }
+}
+
 }

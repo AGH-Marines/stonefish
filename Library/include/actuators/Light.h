@@ -96,6 +96,12 @@ namespace sf
         
         //! A method implementing the rendering of the light dummy.
         std::vector<Renderable> Render();
+
+        //! A method to switch on/off the light.
+        /*!
+         \param on a flag specifying if the light should be switched on
+        */
+        void Switch(bool on);
         
 		//! A method returning actuator frame in the world frame.
 		Transform getActuatorFrame() const;
